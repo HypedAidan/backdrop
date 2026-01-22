@@ -1,4 +1,4 @@
-# Tauri + React + TypeScript – CSS Limitations and Optimizations
+# Tauri + React + TypeScript – CSS Limitations and Optimizations (100% ChatGPT written: Too lazy to make proper example!)
 
 This project demonstrates building a desktop application with **Tauri**, **React**, and **TypeScript**, with a focus on modern CSS features such as `backdrop-filter`. It highlights the limitations developers may encounter, particularly on **Linux using WebKitGTK**, and offers guidance for cross-platform CSS optimizations.
 
@@ -6,7 +6,7 @@ This project demonstrates building a desktop application with **Tauri**, **React
 
 Tauri uses **WebKitGTK** as the web renderer on Linux. While WebKitGTK is sufficient for most web content, it has **notable limitations with modern CSS**:
 
-- `backdrop-filter` and other filter effects often **do not render** correctly.
+- `backdrop-filter` and other filter effects often **do not render**.
 - Complex layering, `mix-blend-mode`, and transparency effects may be **ignored or rendered incorrectly**.
 - Animations, transitions, and shadows can **perform poorly** or appear inconsistently.
 - Font rendering may differ from Chromium-based browsers, affecting layout and readability.
